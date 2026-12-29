@@ -1,0 +1,198 @@
+/* Matches toolbar */
+
+.matches-toolbar {
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+    padding: 20px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.matches-toolbar .form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.matches-note {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+
+/* Matches grid */
+
+.simple-matches-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fill, minmax(280px, 1fr));
+    gap: 22px;
+    align-items: start;
+}
+
+
+/* Match card */
+
+.simple-match-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.simple-match-image {
+    position: relative;
+    height: 220px;
+    background: #e2e8f0;
+}
+
+.simple-match-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.simple-match-content {
+    padding: 20px;
+}
+
+.simple-match-content h3 {
+    color: var(--navy);
+    font-size: 20px;
+    overflow-wrap: anywhere;
+}
+
+.simple-match-content > .btn-secondary {
+    margin-top: 12px;
+}
+
+
+/* Original report */
+
+.matched-report {
+    background: #f1f5f9;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.matched-report small {
+    display: block;
+    color: var(--muted);
+}
+
+.matched-report a {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
+/* Final hybrid score */
+
+.simple-match-score {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 18px 0;
+    padding: 12px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.simple-match-score span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.simple-match-score strong {
+    color: var(--primary);
+    font-size: 24px;
+    white-space: nowrap;
+}
+
+
+/* Claim form */
+
+.claim-form {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.claim-form h3 {
+    color: var(--primary);
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.claim-form p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.claim-form textarea {
+    resize: vertical;
+}
+
+.claim-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+/* Claim status */
+
+.claim-status {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.finder-info {
+    background: #f0fdfa;
+    color: var(--primary-dark);
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.success-message {
+    background: #ecfdf5;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+
+    .matches-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .simple-matches-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .simple-match-image {
+        height: 200px;
+    }
+}

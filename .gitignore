@@ -1,0 +1,49 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# AI model files and cache
+.cache/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Frontend production build
+dist/
+build/
+
+# Deployment files generated locally
+.vercel/
+
+# Private keys
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Temporary uploads
+uploads/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/

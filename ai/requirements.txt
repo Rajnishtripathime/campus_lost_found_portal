@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+transformers>=4.48,<5
+Pillow
+python-multipart
+torch
